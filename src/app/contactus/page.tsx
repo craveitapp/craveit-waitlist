@@ -6,7 +6,11 @@ import PageHero from "@/components/sections/page-hero";
 import { Field, TextInput, Select, Textarea } from "@/components/apply-modal";
 
 const socialLinks = [
-  { name: "LinkedIn", handle: "@craveit", url: "https://linkedin.com/company/getcraveit" },
+  {
+    name: "LinkedIn",
+    handle: "@craveit",
+    url: "https://linkedin.com/company/getcraveit",
+  },
   { name: "TikTok", handle: "@craveit", url: "https://tiktok.com/@getcraveit" },
   { name: "X/Twitter", handle: "@craveit", url: "https://x.com/getcraveit" },
 ];
@@ -53,12 +57,15 @@ export default function ContactPage() {
                   Message sent!
                 </h3>
                 <p className="font-secondary text-[15px] leading-[1.6] m-0">
-                  Thank you for reaching out. We have received your message and will get back to
-                  you soon.
+                  Thank you for reaching out. We have received your message and
+                  will get back to you soon.
                 </p>
               </div>
             ) : (
-              <form onSubmit={submit} className="flex flex-col gap-[22px] font-secondary">
+              <form
+                onSubmit={submit}
+                className="flex flex-col gap-[22px] font-secondary"
+              >
                 <div className="grid grid-cols-[repeat(auto-fit,minmax(160px,1fr))] gap-[22px]">
                   <Field label="First name">
                     <TextInput placeholder="Jane" required />
@@ -68,7 +75,11 @@ export default function ContactPage() {
                   </Field>
                 </div>
                 <Field label="Email address">
-                  <TextInput type="email" placeholder="chidi@example.com" required />
+                  <TextInput
+                    type="email"
+                    placeholder="chidi@example.com"
+                    required
+                  />
                 </Field>
                 <Field label="What's this about?">
                   <Select required defaultValue="">
@@ -80,7 +91,11 @@ export default function ContactPage() {
                   </Select>
                 </Field>
                 <Field label="Message">
-                  <Textarea rows={5} placeholder="Tell us what's on your mind..." required />
+                  <Textarea
+                    rows={5}
+                    placeholder="Tell us what's on your mind..."
+                    required
+                  />
                 </Field>
                 <div>
                   <button
@@ -108,7 +123,8 @@ export default function ContactPage() {
                   Email us
                 </h3>
                 <p className="font-secondary text-[15px] leading-[1.7] text-text-secondary m-0 mb-[20px]">
-                  For general questions, partnerships, or anything else, reach out to us at:
+                  For general questions, partnerships, or anything else, reach
+                  out to us at:
                 </p>
                 <a
                   href="mailto:support@getcraveit.com"
@@ -120,46 +136,85 @@ export default function ContactPage() {
             </div>
             <div className="bg-white rounded-[24px] overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,.04)] flex flex-col">
               <div className="h-[200px] w-full bg-[#FBEEE1] flex items-center justify-center">
-                <svg viewBox="0 0 200 200" className="w-[170px] h-[170px]" fill="none">
-                  <rect x="42" y="70" width="116" height="70" rx="10" fill="#E96029" />
+                {/* <svg
+                  viewBox="0 0 200 200"
+                  className="w-[170px] h-[170px]"
+                  fill="none"
+                >
+                  <rect
+                    x="42"
+                    y="70"
+                    width="116"
+                    height="70"
+                    rx="10"
+                    fill="#E96029"
+                  />
                   <path
                     d="M42 74 q10 -14 20 0 t20 0 t20 0 t20 0 t20 0 t20 0"
                     stroke="#C74718"
                     strokeWidth="0"
                     fill="#E9A23B"
                   />
-                  <rect x="52" y="96" width="96" height="30" rx="5" fill="#B9762F" />
-                  <rect x="60" y="60" width="80" height="14" rx="7" fill="#F2C230" />
+                  <rect
+                    x="52"
+                    y="96"
+                    width="96"
+                    height="30"
+                    rx="5"
+                    fill="#B9762F"
+                  />
+                  <rect
+                    x="60"
+                    y="60"
+                    width="80"
+                    height="14"
+                    rx="7"
+                    fill="#F2C230"
+                  />
                   <circle cx="100" cy="52" r="16" fill="#C68642" />
                   <path d="M86 50 a14 14 0 0 1 28 0Z" fill="#fff" />
+                </svg> */}
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 200 200"
+                  className="w-[170px] h-[170px]"
+                  fill="none"
+                >
+                  <ellipse cx="53" cy="132" rx="49" ry="10.5" fill="#957A22" />
+
+                  <path
+                    d="M53 129C53 129 9 80 9 51a44.5 44.5 0 0 1 89 0C98 80 53 129 53 129Z"
+                    fill="#E96029"
+                  />
+                  <circle cx="53" cy="50" r="18" fill="#FFFFFF" />
+                  <circle cx="53" cy="50" r="8.5" fill="#C08440" />
+
+                  <rect
+                    x="83"
+                    y="92"
+                    width="36"
+                    height="27"
+                    rx="5"
+                    fill="#B87333"
+                  />
+                  <rect
+                    x="89"
+                    y="83"
+                    width="24"
+                    height="11"
+                    rx="5"
+                    fill="#F2C230"
+                  />
                 </svg>
               </div>
               <div className="p-[32px]">
                 <h3 className="font-primary font-semibold text-[22px] text-text-primary m-0 mb-[12px]">
-                  Become a vendor
+                  Our address
                 </h3>
                 <p className="font-secondary text-[15px] leading-[1.7] text-text-secondary m-0 mb-[20px]">
-                  Cook real food? Download the app and sign up as a vendor to start reaching
-                  customers.
+                  No 1 Umu Nkwuo Aniabor Street, Ndi Eke Agu Amechi, Awkunanaw
+                  St, Enugu
                 </p>
-                <Link
-                  href="/vendor"
-                  className="text-brand font-medium text-[15px] inline-flex items-center gap-[8px] no-underline"
-                >
-                  Learn more{" "}
-                  <svg
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                  </svg>
-                </Link>
               </div>
             </div>
           </div>
@@ -177,7 +232,8 @@ export default function ContactPage() {
               Find us where the content lives.
             </h2>
             <p className="font-secondary text-[clamp(15px,1.5vw,18px)] text-[#A3A3A3] max-w-[640px] mx-auto mb-[56px]">
-              Food videos, vendor stories, and behind-the-scenes of building Craveit.
+              Food videos, vendor stories, and behind-the-scenes of building
+              Craveit.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-[20px]">
               {socialLinks.map((s) => (
